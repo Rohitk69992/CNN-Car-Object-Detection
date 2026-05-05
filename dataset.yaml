@@ -1,0 +1,6 @@
+
+train: C:/Users/rohit/Downloads/ann mini project/output_dir/images/train
+val: C:/Users/rohit/Downloads/ann mini project/output_dir/images/val
+
+nc: 1
+names: ["car"]
